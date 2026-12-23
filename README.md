@@ -1,62 +1,93 @@
-<!-- 🌈 Colorful & Stylish GitHub Intro with GIFs -->
-<div align="center" style="padding: 20px; border-radius: 20px; background: linear-gradient(to right, #0f2027, #203a43, #2c5364); color: white;">
+# Hi, I'm R. Srujan 👋
 
-  <h1 style="font-size: 3em; font-weight: bold; background: linear-gradient(to right, #00ffe7, #0abde3); -webkit-background-clip: text; color: transparent;">
-    👋 Hey, I'm R. Srujan
-  </h1>
+### Software Developer | AI & Machine Learning Enthusiast | Data Analytics
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00FFD1&center=true&vCenter=true&width=550&lines=Machine+Learning+Enthusiast+⚙️;Data+Science+Explorer+📊;AI+Dreamer+🤖;Full+Time+Student%2C+Part+Time+Coder+💻" alt="Typing SVG" />
-  
-  <p style="font-size: 1.2em; margin-top: 20px;">
-    🚀 Passionate about building smart solutions using Python and Machine Learning.<br>
-    🌟 Transforming raw data into actionable insights & predictive models.
-  </p>
+I am a Computer Science and Engineering graduate (2026) with a strong interest in building intelligent, data-driven applications and scalable software solutions.
 
-  <br/>
+I enjoy working with Python, machine learning, and backend technologies to solve real-world problems. My focus is on combining software engineering principles with AI-driven innovation to develop practical and impactful solutions.
 
-  <!-- 🚀 Connect Section -->
-  <h2 style="color: #00ffe7;">🔗 Connect with Me</h2>
-  <p>
-    <a href="https://github.com/rsrujan" target="_blank">
-      <img src="https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white"/>
-    </a>
-    <a href="https://linkedin.com/in/r-srujan-9a0330268" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/>
-    </a>
-    <a href="mailto:rsrujan1234@gmail.com" target="_blank">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-    </a>
-  </p>
+---
 
-  <!-- 🛠️ Tech Stack -->
-  <h2 style="color: #00ffe7;">🛠️ Languages & Tools</h2>
-  <p>
-    <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-    <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-  </p>
+### 👨‍💻 About Me
 
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" style="border-radius: 10px;" alt="Data Science"/>
+- 🎓 Computer Science & Engineering — Centurion University of Technology and Management.
+- 💻 Interested in Software Development, Artificial Intelligence, and Machine Learning.
+- 🧠 Exploring Generative AI, Retrieval-Augmented Generation (RAG), and Deep Learning.
+- 📊 Experienced in data analysis, predictive modeling, and data visualization.
+- 🚀 Building practical projects using Python and modern development technologies.
+- 🌱 Continuously learning and improving my problem-solving and engineering skills.
 
-  <!-- 📊 GitHub Stats -->
-<!-- 📊 GitHub Stats -->
-<h2 style="color: #00ffe7;">📊 GitHub Stats</h2>
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=rsrujan&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" alt="R. Srujan GitHub Stats"/>
-  <br/>
-  <img src="https://github-readme-streak-stats.demolab.com/?user=rsrujan&theme=tokyonight&hide_border=true&border_radius=10" alt="R. Srujan GitHub Streak"/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsrujan&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" alt="Top Languages"/>
-</p>
+---
 
+### 🛠️ Technical Skills
 
-  <!-- ✨ Fun Fact -->
-  <h2 style="color: #00ffe7;">✨ Fun Fact</h2>
-  <p>Sometimes I debug my models by whispering to them... and shockingly it works 🤯😂</p>
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**AI & Machine Learning**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+
+**Data Analytics & Visualization**
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+**Tools & Technologies**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| [NEXUS AI – Grounded RAG Assistant](https://github.com/rsrujan/NEXUS-AI-Grounded-RAG-Assistant) | AI-powered assistant focused on grounded responses using Retrieval-Augmented Generation. | Python, RAG, Generative AI |
+| [Web-Based Retinal Eye Disease Classification](https://github.com/rsrujan/web-based-eye-disease-classification) | Deep learning-based classification of retinal diseases using transfer learning. | Python, TensorFlow, VGG16, Streamlit |
+| Flood & Commute Route Risk Engine | Risk-aware route planning using road networks and simulated flood hazard information. | Python, FastAPI, OSMnx, NetworkX |
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rsrujan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rsrujan&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
+
+<img width="75%" src="https://github-readme-streak-stats.demolab.com?user=rsrujan&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+
+</div>
+
+---
+
+### 🤝 Connect With Me
+
+<div align="left">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rsrujan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/r-srujan-9a0330268)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rsrujan1234@gmail.com)
+
+</div>
+
+---
+
+<div align="center">
+
+**"Building intelligent solutions. Learning continuously. Engineering for impact."**
+
+![Profile Views](https://komarev.com/ghpvc/?username=rsrujan&color=blue&style=flat-square&label=Profile+Views)
 
 </div>
